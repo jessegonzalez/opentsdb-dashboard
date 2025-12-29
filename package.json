@@ -5,7 +5,7 @@
   "licenses": [{ "type": "MIT", "url" : "http://github.com/clover/opentsdb-dashboard/raw/master/LICENSE" }],
   "author": { "name":"Marcus Westin", "email":"narcvs@gmail.com", "url":"http://marcuswest.in" },
   "dependencies": {
-    "express": "=2.2.1",
+    "express": "=4.22.0",
     "raphael": "=1.4.7-npm-1.0.1",
     "require": "=0.4.4",
     "std":     "=0.1.22"
